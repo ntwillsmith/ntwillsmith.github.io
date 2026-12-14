@@ -29,13 +29,18 @@ and the manual deployment requirement. They do not replace a real browser review
 ## Content and factual boundaries
 
 - `index.html`: introduction, featured project, project note, and About section.
-  The biography explains the user-provided "not THE Will Smith" handle origin.
+  The biography covers the user-provided "not THE Will Smith" handle origin,
+  Dynamics/Power Platform work since 2016, and current Solution Architect work
+  building agents with Copilot Studio.
   No employment, credentials, project results, or benchmarks have been inferred.
 - `styles.css`: colors, layout, responsive breakpoints, and reduced-motion behavior.
 - `app.js`: initial repository snapshot and accessible browser interactions.
 - `projects.js`: public GitHub API loading, metadata normalization, and filtering.
 - `theme.js`: pre-paint theme selection and the accessible light/dark toggle.
-- `assets/favicon.svg`: original local favicon. All other artwork is CSS.
+- `assets/profile.png`: the owner's supplied profile portrait, served locally
+  rather than hotlinked from LinkedIn. Replace this file to update the picture;
+  update the image dimensions and alt text in `index.html` if needed.
+- `assets/favicon.svg`: original local favicon. Decorative artwork is CSS.
 
 The initial snapshot was verified against the public GitHub API on December 14,
 2026. It includes the account's two public repositories: this website and
@@ -43,9 +48,9 @@ The initial snapshot was verified against the public GitHub API on December 14,
 language metadata. The latter is explicitly described as a learning exercise;
 "Non-fork" reports GitHub's fork flag, not original authorship or completion.
 The profile had no public name or biography; the About section instead uses the
-handle's origin supplied directly by the owner.
-The site's HTML/CSS/JavaScript and artwork are original, not copied from the
-reference portfolio.
+handle's origin and career summary supplied directly by the owner.
+The site's HTML/CSS/JavaScript and decorative artwork are original, not copied
+from the reference portfolio. The portrait was supplied separately by the owner.
 
 **Load from GitHub** requests the account's current public repositories directly
 from `api.github.com`, only after the visitor clicks. It paginates through every

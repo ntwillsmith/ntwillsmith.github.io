@@ -188,9 +188,11 @@ select { max-width: 160px; padding: 7px 10px; color: var(--ink); font-size: 11px
 .note-columns p { font-size: 12px; color: var(--muted); line-height: 1.9; margin: 0; }
 .about-section { background: var(--about); border-block: 1px solid var(--line); padding-block: 65px; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 96px; }
+.profile-photo { display: block; width: 160px; height: 160px; max-width: 100%; object-fit: cover; border: 1px solid var(--line); border-radius: 24px; margin-bottom: 28px; box-shadow: 8px 8px 0 var(--visual); }
 .about-grid h2 { font-size: 54px; letter-spacing: -2px; }
 .about-grid h2 span { color: var(--heading-accent); }
 .about-lead { font-size: 20px; line-height: 1.65; letter-spacing: -.3px; margin: 0 0 24px; }
+.about-links { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
 .bio-story { border-left: 2px solid var(--heading-accent); padding-left: 18px; margin-bottom: 25px; }
 .bio-story .eyebrow { font-size: 9px; }
 .bio-story p { font-size: 12px; color: var(--muted); line-height: 1.9; margin-bottom: 0; }
