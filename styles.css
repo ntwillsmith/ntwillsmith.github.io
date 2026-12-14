@@ -191,9 +191,9 @@ select { max-width: 160px; padding: 7px 10px; color: var(--ink); font-size: 11px
 .about-grid h2 { font-size: 54px; letter-spacing: -2px; }
 .about-grid h2 span { color: var(--heading-accent); }
 .about-lead { font-size: 20px; line-height: 1.65; letter-spacing: -.3px; margin: 0 0 24px; }
-.bio-placeholder { border-left: 2px solid var(--heading-accent); padding-left: 18px; margin-bottom: 25px; }
-.bio-placeholder .eyebrow { font-size: 9px; }
-.bio-placeholder p { font-size: 12px; color: var(--muted); line-height: 1.9; margin-bottom: 0; }
+.bio-story { border-left: 2px solid var(--heading-accent); padding-left: 18px; margin-bottom: 25px; }
+.bio-story .eyebrow { font-size: 9px; }
+.bio-story p { font-size: 12px; color: var(--muted); line-height: 1.9; margin-bottom: 0; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 118px; }
 .site-footer p { font-size: 10px; color: var(--muted); }
 .site-footer > a:last-child { font-size: 10px; text-decoration: none; }

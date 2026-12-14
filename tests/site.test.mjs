@@ -19,7 +19,6 @@ test("the baseline works without JavaScript or third-party assets", () => {
   assert.match(html, /name="viewport"/);
   assert.match(html, /class="skip-link"/);
   assert.match(html, /<noscript>/);
-  assert.match(html, /Biography \/ Coming soon/);
   assert.match(html, /https:\/\/github.com\/ntwillsmith\/ntwillsmith.github.io/);
   assert.doesNotMatch(html, /<(?:script|link|img)[^>]+(?:src|href)="https?:/);
 });

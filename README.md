@@ -29,7 +29,7 @@ and the manual deployment requirement. They do not replace a real browser review
 ## Content and factual boundaries
 
 - `index.html`: introduction, featured project, project note, and About section.
-  The biography is visibly marked "Coming soon"; replace it with your own words.
+  The biography explains the user-provided "not THE Will Smith" handle origin.
   No employment, credentials, project results, or benchmarks have been inferred.
 - `styles.css`: colors, layout, responsive breakpoints, and reduced-motion behavior.
 - `app.js`: initial repository snapshot and accessible browser interactions.
@@ -42,7 +42,8 @@ The initial snapshot was verified against the public GitHub API on December 14,
 `skills-getting-started-with-github-copilot`, using their public descriptions and
 language metadata. The latter is explicitly described as a learning exercise;
 "Non-fork" reports GitHub's fork flag, not original authorship or completion.
-The profile had no public name or biography, so those details are not invented.
+The profile had no public name or biography; the About section instead uses the
+handle's origin supplied directly by the owner.
 The site's HTML/CSS/JavaScript and artwork are original, not copied from the
 reference portfolio.
 
