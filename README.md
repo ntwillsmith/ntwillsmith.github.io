@@ -42,10 +42,10 @@ and the manual deployment requirement. They do not replace a real browser review
   update the image dimensions and alt text in `index.html` if needed.
 - `assets/favicon.svg`: original local favicon. Decorative artwork is CSS.
 
-The initial snapshot was verified against the public GitHub API on December 14,
-2026. It includes the account's two public repositories: this website and
-`skills-getting-started-with-github-copilot`, using their public descriptions and
-language metadata. The latter is explicitly described as a learning exercise;
+The offline snapshot includes this website. To keep a repository off the
+portfolio, omit it from both offline snapshots and add its lowercase name to
+`HIDDEN_REPOSITORIES` in `projects.js` so live refreshes exclude it too. This
+does not change the repository's visibility on GitHub.
 "Non-fork" reports GitHub's fork flag, not original authorship or completion.
 The profile had no public name or biography; the About section instead uses the
 handle's origin and career summary supplied directly by the owner.
@@ -54,7 +54,7 @@ from the reference portfolio. The portrait was supplied separately by the owner.
 
 **Load from GitHub** requests the account's current public repositories directly
 from `api.github.com`, only after the visitor clicks. It paginates through every
-result, keeps descriptions as plain text, labels forks/archives, and does not
+result, skips hidden repositories, keeps descriptions as plain text, labels forks/archives, and does not
 request private data or credentials. GitHub receives the visitor's network
 request. No other external requests are needed. On an API limit, timeout, or
 failed page, the previous complete list stays visible with an explanatory status

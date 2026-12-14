@@ -15,14 +15,6 @@ let projects = [{
   fork: false,
   archived: false,
   url: "https://github.com/ntwillsmith/ntwillsmith.github.io",
-}, {
-  name: "skills-getting-started-with-github-copilot",
-  description: "Exercise: Get started using GitHub Copilot",
-  language: "JavaScript",
-  topics: [],
-  fork: false,
-  archived: false,
-  url: "https://github.com/ntwillsmith/skills-getting-started-with-github-copilot",
 }];
 
 function element(tag, className, text) {
@@ -92,7 +84,7 @@ refresh.addEventListener("click", async () => {
     projects = latest;
     updateLanguages();
     render();
-    status.textContent = `Loaded directly from public GitHub metadata at ${new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}. Forks and archives are labeled.`;
+    status.textContent = `Portfolio list updated from GitHub at ${new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}. Forks and archives are labeled.`;
     refresh.textContent = "Refresh from GitHub ↻";
   } catch (error) {
     status.textContent = `${error instanceof Error ? error.message : "Could not load GitHub repositories."} ${projects.length} previously shown ${projects.length === 1 ? "repository is" : "repositories are"} still available. You can also browse GitHub using the link below.`;

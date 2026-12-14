@@ -1,5 +1,6 @@
 export const OWNER = "ntwillsmith";
 export const PORTFOLIO = "ntwillsmith.github.io";
+const HIDDEN_REPOSITORIES = new Set(["skills-getting-started-with-github-copilot"]);
 
 export function normalizeRepository(repo) {
   if (!repo || repo.owner?.login?.toLowerCase() !== OWNER || typeof repo.name !== "string" || !/^[\w.-]+$/.test(repo.name)) {
@@ -46,7 +47,7 @@ export async function fetchPublicProjects(fetcher = fetch) {
     }
     const records = await response.json();
     if (!Array.isArray(records)) throw new Error("GitHub returned an unexpected response.");
-    projects.push(...records.map(normalizeRepository));
+    projects.push(...records.map(normalizeRepository).filter((project) => !HIDDEN_REPOSITORIES.has(project.name.toLowerCase())));
     if (records.length < 100) return projects;
   }
 }

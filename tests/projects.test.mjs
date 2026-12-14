@@ -34,14 +34,18 @@ test("normalizes missing metadata and rejects unexpected owners or names", () =>
   assert.throws(() => normalizeRepository(repo("../example")));
 });
 
-test("loads every page without silently dropping repositories", async () => {
+test("omits hidden repositories without cutting pagination short", async () => {
   const calls = [];
   const result = await fetchPublicProjects(async (url, options) => {
     calls.push(url);
     assert.equal(options.credentials, "omit");
-    return { ok: true, json: async () => calls.length === 1 ? Array.from({ length: 100 }, (_, i) => repo(`project-${i}`)) : [repo("last")] };
+    return { ok: true, json: async () => calls.length === 1
+      ? [repo("skills-getting-started-with-github-copilot"), ...Array.from({ length: 99 }, (_, i) => repo(`project-${i}`))]
+      : [repo("last")] };
   });
-  assert.equal(result.length, 101);
+  assert.equal(result.length, 100);
+  assert.ok(result.every((project) => project.name !== "skills-getting-started-with-github-copilot"));
+  assert.equal(result.at(-1).name, "last");
   assert.match(calls[1], /page=2$/);
 });
 
