@@ -1,0 +1,14 @@
+{
+  "name": "ntwillsmith-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free personal portfolio for GitHub Pages",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check": "node --check app.js && node --check projects.js && node --check theme.js && node --check scripts/serve.mjs && node --check scripts/build.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

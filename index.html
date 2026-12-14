@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ed">
+    <meta name="description" content="The personal portfolio of ntwillsmith. Explore public GitHub projects, source code, and project notes.">
+    <title>ntwillsmith — projects &amp; notes</title>
+    <script src="./theme.js"></script>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="./" aria-label="ntwillsmith home"><span class="brand-mark" aria-hidden="true">n<span>.</span></span>ntwillsmith</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#notes">Notes</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-github" href="https://github.com/ntwillsmith">GitHub <span aria-hidden="true">↗</span></a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg class="theme-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 15.5A9 9 0 0 1 8.5 4 9 9 0 1 0 20 15.5Z"/></svg>
+        <svg class="theme-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <span>Dark mode</span>
+      </button>
+      <span id="theme-status" class="sr-only" role="status"></span>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> A personal corner of the internet</p>
+          <h1 id="hero-title">Small ideas.<br><span>Useful things.</span></h1>
+          <p class="hero-description">A growing collection of public projects, experiments, and the thinking behind them. Open the source. Follow the details.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">Explore the projects <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#about">A little about this space <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-footnote">Built in the open. Room to grow.</p>
+        </div>
+        <div class="workbench" aria-hidden="true">
+          <div class="workbench-bar"><span><i></i><i></i><i></i></span><span>the workbench / 001</span><span>↗</span></div>
+          <div class="workbench-content">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="coordinate coordinate-top">IDEA → ITERATION</div>
+            <div class="tile tile-code"><span class="tile-label">01 / MAKE</span><strong>&lt;/&gt;</strong><span>Start with a question.</span></div>
+            <div class="tile tile-note"><span class="tile-label">02 / LEARN</span><strong>↗</strong><span>Leave a useful trail.</span></div>
+            <div class="workbench-caption"><span class="status-dot"></span> Always a work in progress <span>+</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section section-pad" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <div><p class="eyebrow">01 / The work</p><h2 id="projects-title">The project shelf<span>.</span></h2></div>
+            <p>A closer look at what’s here.<br> No invented metrics. Just the work.</p>
+          </div>
+          <article class="featured-project">
+            <div class="featured-visual" aria-hidden="true">
+              <span class="visual-label">PERSONAL SPACE / V.01</span>
+              <div class="mini-window"><div class="mini-nav"><b>n.</b><span>projects &amp; notes ↗</span></div><div class="mini-title">A place for<br>what’s next<span>_</span></div><div class="mini-lines"><i></i><i></i><i></i></div></div>
+              <span class="visual-bottom">HTML + CSS + JAVASCRIPT <span>↗</span></span>
+            </div>
+            <div class="featured-copy">
+              <p class="eyebrow">Featured / This very website</p>
+              <h3>A home for the work.</h3>
+              <p>A lightweight portfolio that puts projects first. A searchable shelf of public repositories, a space for project notes, and no framework standing between the content and the page.</p>
+              <ul class="tags" aria-label="Project technologies"><li>Static web</li><li>GitHub Pages</li><li>Vanilla JavaScript</li></ul>
+              <div class="featured-links"><a class="text-link" href="#portfolio-note">Read the project note <span aria-hidden="true">→</span></a><a href="https://github.com/ntwillsmith/ntwillsmith.github.io">View source <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <div class="shelf-heading"><h3>Browse the repositories</h3><span class="shelf-label">Public by default. Source linked.</span></div>
+          <div id="repository-tools" class="repository-tools" hidden>
+            <fieldset class="filters"><legend class="sr-only">Repository type</legend>
+              <label><input type="radio" name="type" value="all" checked><span>All projects</span></label>
+              <label><input type="radio" name="type" value="original"><span>Non-forks</span></label>
+              <label><input type="radio" name="type" value="fork"><span>Forks</span></label>
+              <label><input type="radio" name="type" value="archived"><span>Archived</span></label>
+            </fieldset>
+            <div class="search-controls">
+              <label class="sr-only" for="language">Filter by language</label>
+              <select id="language"><option value="all">All languages</option></select>
+              <label class="search-box" for="search"><span class="sr-only">Search repositories</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a project…" autocomplete="off"></label>
+            </div>
+          </div>
+          <div class="repository-status"><p id="repository-status" role="status">Public repository snapshot · December 14, 2026. Load from GitHub for the latest list.</p><button id="refresh-repositories" class="subtle-button" type="button" hidden>Load from GitHub <span aria-hidden="true">↻</span></button></div>
+          <p id="results-count" class="results-count" role="status" hidden></p>
+          <div id="repository-grid" class="repository-grid">
+            <article class="repository-card">
+              <div class="card-top"><span class="repo-icon" aria-hidden="true">⌘</span><span class="repo-kind">Non-fork</span></div>
+              <h4><a href="https://github.com/ntwillsmith/ntwillsmith.github.io">ntwillsmith.github.io <span aria-hidden="true">↗</span></a></h4>
+              <p>Personal website and project portfolio.</p>
+              <div class="card-footer"><span>Website</span><a href="#portfolio-note">Project note →</a></div>
+            </article>
+            <article class="repository-card">
+              <div class="card-top"><span class="repo-icon" aria-hidden="true">⌘</span><span class="repo-kind">Non-fork</span></div>
+              <h4><a href="https://github.com/ntwillsmith/skills-getting-started-with-github-copilot">skills-getting-started-with-github-copilot <span aria-hidden="true">↗</span></a></h4>
+              <p>Exercise: Get started using GitHub Copilot</p>
+              <div class="card-footer"><span>JavaScript</span><a href="https://github.com/ntwillsmith/skills-getting-started-with-github-copilot">View repository ↗</a></div>
+            </article>
+          </div>
+          <div id="empty-state" class="empty-state" hidden><h4>No projects match just yet.</h4><p>Try a different search or clear the filters.</p><button id="reset-filters" class="button button-dark" type="button">Clear filters</button></div>
+          <noscript><p class="notice">Repository search needs JavaScript. You can still read this site and <a href="https://github.com/ntwillsmith?tab=repositories">browse all public repositories on GitHub</a>.</p></noscript>
+          <a class="all-repos text-link" href="https://github.com/ntwillsmith?tab=repositories">Browse everything on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section id="notes" class="wrap section-pad" aria-labelledby="notes-title">
+        <div class="section-heading"><div><p class="eyebrow">02 / Behind the build</p><h2 id="notes-title">A little more context<span>.</span></h2></div><p>The decisions behind the projects.<br> Starting with this one.</p></div>
+        <article id="portfolio-note" class="project-note">
+          <div class="note-index"><span>NOTE / 001</span><span class="note-type">Build notes</span></div>
+          <div class="note-body"><h3>Keeping a personal site simple.</h3><p class="note-intro">The goal: make the work easy to explore, without making the website another thing to maintain.</p>
+            <div class="note-columns"><div><h4>The approach</h4><p>Plain HTML, CSS, and JavaScript. The introduction and this note are readable without JavaScript. Search and filters enhance the repository shelf when it’s available.</p></div><div><h4>The source of truth</h4><p>Repository names, descriptions, languages, and links come from public GitHub metadata. “Non-fork” is a GitHub repository status, not a claim of authorship; learning exercises stay labeled as exercises.</p></div><div><h4>What comes next</h4><p>This is the starting point. More featured projects and first-hand write-ups can be added as the portfolio takes shape. No results or benchmarks are claimed here.</p></div></div>
+            <a class="text-link" href="https://github.com/ntwillsmith/ntwillsmith.github.io">Explore the implementation <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="wrap about-grid"><div><p class="eyebrow">03 / A work in progress</p><h2>Hey, I’m<br><span>ntwillsmith.</span></h2></div><div class="about-copy"><p class="about-lead">This is my space for public projects and the notes that give them context.</p><div class="bio-placeholder"><span class="eyebrow">Biography / Coming soon</span><p>A personal introduction belongs here: what I’m interested in, what I’m working on, and what I’d like to explore next.</p></div><a class="button button-dark" href="https://github.com/ntwillsmith">Find me on GitHub <span aria-hidden="true">↗</span></a></div></div>
+      </section>
+    </main>
+    <footer class="wrap site-footer"><a class="wordmark" href="./"><span class="brand-mark" aria-hidden="true">n<span>.</span></span>ntwillsmith</a><p>A small website. An open notebook.</p><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>
